@@ -1,4 +1,59 @@
 {
+	"gpgnode-13": {
+		"powersave": {"mem_draw": 0.40492187500000004, "linear": [0.5690333333333334, 54.869242424242444], "min_watts": 48.26333333333333, "max_watts": 104.74000000000001},
+		"performance": {"mem_draw": 0.41192708333333333, "linear": [0.7337060606060605, 61.49803030303033], "min_watts": 50.57333333333333, "max_watts": 125.17666666666666},
+		"ondemand": {"mem_draw": 0.262427, "linear": [0.7197515151515149, 63.14606060606065], "min_watts": 51.02, "max_watts": 125.19},
+		"schedutil": {"mem_draw": 0.40622395833333336, "linear": [0.7341545454545456, 60.92318181818182], "min_watts": 48.593333333333334, "max_watts": 124.59666666666668},
+		"ondemand-bg": {"mem_draw": 0.243, "linear": [0.7255727272727271, 62.80257575757576]},
+		"tdp_per_core": 11.875,
+		"system_cores": 32,
+		"memory": 64,
+		"cpu_model": "Intel Xeon E5-2640"
+	}, 
+	"gpgnode-14": {
+		"powersave": {"mem_draw": 0.3639322916666667, "linear": [0.5640818181818181, 55.74015151515152], "min_watts": 49.49, "max_watts": 105.49666666666667},
+		"performance": {"mem_draw": 0.36541666666666667, "linear": [0.7204060606060608, 62.24242424242424], "min_watts": 51.583333333333336, "max_watts": 125.29},
+		"ondemand": {"mem_draw": 0.262427, "linear": [0.718627272727273, 62.87833333333333], "min_watts": 51.52666666666667, "max_watts": 124.61333333333333},
+		"schedutil": {"mem_draw": 0.3647135416666667, "linear": [0.7264787878787882, 61.55515151515153 ], "min_watts": 49.699999999999996, "max_watts": 125.2},
+		"ondemand-bg": {"mem_draw": 0.201, "linear": [0.7191848484848484, 63.2937878787879]},
+		"tdp_per_core": 11.875,
+		"system_cores": 32,
+		"memory": 64,
+		"cpu_model": "Intel Xeon E5-2640"
+	}, 
+	"gpgnode-15": {
+		"powersave": {"mem_draw": 0.4079427083333333, "linear": [0.6816757575757575, 60.31136363636367], "min_watts": 53.48666666666667, "max_watts": 120.46666666666665},
+		"performance": {"mem_draw": 0.4097135416666666, "linear": [0.8312454545454548, 65.84257575757576], "min_watts": 54.870000000000005, "max_watts": 139.45000000000002},
+		"ondemand": {"mem_draw": 0.262427, "linear": [0.83709696969697, 65.52666666666667], "min_watts": 53.52333333333333, "max_watts": 138.66},
+		"schedutil": {"mem_draw": 0.40893229166666667, "linear": [0.8472757575757575, 65.23409090909094], "min_watts": 53.48333333333333, "max_watts": 139.70333333333335},
+		"ondemand-bg": {"mem_draw": 0.253, "linear": [0.8375000000000004, 66.40530303030306]},
+		"tdp_per_core": 11.875,
+		"system_cores": 32,
+		"memory": 64,
+		"cpu_model": "Intel Xeon E5-2640"
+	}, 
+	"gpgnode-16": {
+		"powersave": {"mem_draw": 0.3415625, "linear": [0.5094606060606062, 51.753333333333345], "min_watts": 45.77, "max_watts": 96.39},
+		"ondemand": {"mem_draw": 0.262427, "linear": [0.6253636363636366, 57.07181818181819], "min_watts": 47.129999999999995, "max_watts": 111.27},
+		"performance": {"mem_draw": 0.34390625, "linear": [0.6263848484848489, 56.408939393939384], "min_watts": 46.803333333333335, "max_watts": 111.17333333333333},
+		"schedutil": {"mem_draw": 0.3421614583333333, "linear": [0.633030303030303, 56.0127272727273], "min_watts": 45.98666666666667, "max_watts": 111.33},
+		"ondemand-bg": {"mem_draw": 0.183, "linear": [0.6191969696969697, 57.45257575757575]},
+		"tdp_per_core": 11.875,
+		"system_cores": 32,
+		"memory": 64,
+		"cpu_model": "Intel Xeon E5-2640"
+	},
+	"gpgnode-18": {
+		"powersave": {"mem_draw": 0.332578125, "linear": [0.5489303030303031, 53.25893939393939], "min_watts": 47.53333333333333, "max_watts": 101.70333333333333},
+		"performance": {"mem_draw": 0.3357291666666667, "linear": [0.6604242424242427, 57.45878787878792], "min_watts": 48.776666666666664, "max_watts": 115.54},
+		"ondemand": {"mem_draw": 0.262427, "linear": [0.6498333333333333, 58.52772727272729], "min_watts": 48.5, "max_watts": 114.56666666666666},
+		"schedutil": {"mem_draw": 0.33437500000000003, "linear": [0.6700424242424244, 56.94515151515153], "min_watts": 47.25333333333333, "max_watts": 115.37666666666667},
+		"ondemand-bg": {"mem_draw": 0.183, "linear": [ 0.6591939393939394, 57.9087878787879 ]},
+		"tdp_per_core": 11.875,
+		"system_cores": 32,
+		"memory": 64,
+		"cpu_model": "Intel Xeon E5-2640"
+	},
 	"ramses": {
 		"tdp_per_core": 3.515625,
 		"system_cores": 64,

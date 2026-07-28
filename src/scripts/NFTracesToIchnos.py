@@ -42,12 +42,12 @@ def convert_contains(trace_dir: str, out_dir: str, pattern: str):
     for src in csv_files:
         if pattern in src:
             try:
-                traces = UniversalTrace.from_nextflow_trace_csv(src)
+                traces = IchnosTrace.from_nextflow_trace_csv(src)
             except Exception as e:
                 print(f"[WARN] Failed to parse {os.path.basename(src)}: {e}")
                 continue
             dest = os.path.join(out_dir, os.path.basename(src))
-            UniversalTrace.to_csv(traces, dest)
+            IchnosTrace.to_csv(traces, dest)
             rel_dest = os.path.relpath(dest, os.getcwd())
             print(f"Converted {os.path.basename(src)}: {len(traces)} rows -> {rel_dest}")
             count_total += len(traces)
